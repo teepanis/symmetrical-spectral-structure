@@ -3,7 +3,7 @@
 Teepanis Chachiyo <teepanisc@nu.ac.th>, Department of Physics, Faculty of Science, Naresuan University, Phitsanulok 65000, Thailand.
 
 ## File List
-1. **taxonomy_supporting_info.ipynb**: Python notebook for the spectral taxonomy paper
+1. **taxonomy_supporting_info.ipynb**: Python code, detailed derivations, and data reported in the taxonomy paper.
    
 <br>
 The research article preprint >> <a href="https://arxiv.org/abs/2607.07731">https://arxiv.org/abs/2607.07731</a>
